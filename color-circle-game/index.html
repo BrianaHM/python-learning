@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Week 12</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="slidecontain">
+            <div class="slides">
+                <div id="slideintro">
+                    <h1 id="le">
+                        Here you play a game where you pick the circle that's a different color.
+                        It will get increasingly harder as you progress.
+                        <a href="#slide1">Click to move</a>
+                    </h1>
+                </div>
+
+                <div class="sli" id="slide1">
+                    <div class="grid">
+                        <div class="item1" id="card1">
+                            <a href="#slide2">
+                                <div class="card cardset1" id="diffcolor1">
+                                    <p class="cp">1</p>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="item1" id="card2">
+                            <div class="card cardset1">
+                                <p class="cp">2</p>
+                            </div>
+                        </div>
+                        <div class="item1" id="card3">
+                            <div class="card cardset1">
+                                <p>3</p>
+                            </div>
+                        </div>
+                        <div class="item1" id="card4">
+                            <div class="card cardset1">
+                                <p>4</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sli" id="slide2">
+                    <div class="grid">
+                        <div class="item1" id="card201">
+                            <div class="card cardset2">
+                                <p class="cp">1</p>
+                            </div>
+                        </div>
+                        <div class="item1" id="card202">
+                            <div class="card cardset2">
+                                <p class="cp">2</p>
+                            </div>
+                        </div>
+                        <div class="item1" id="card203">
+                            <div class="card cardset2">
+                                <p>3</p>
+                            </div>
+                        </div>
+                        <div class="item1" id="card204">
+                            <a href="#slide3">
+                                <div class="card cardset2" id="diffcolor2">
+                                    <p>4</p>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sli" id="slide3">
+                    <div class="grid">
+                        <div class="item1" id="card301">
+                            <div class="card cardset3">
+                                <p class="cp">1</p>
+                            </div>
+                        </div>
+                        <div class="item1" id="card302">
+                            <a href="#slide4">
+                                <div class="card cardset3" id="diffcolor3">
+                                    <p class="cp">2</p>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="item1" id="card303">
+                            <div class="card cardset3">
+                                <p>3</p>
+                            </div>
+                        </div>
+                        <div class="item1" id="card304">
+                            <div class="card cardset3">
+                                <p>4</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sli" id="slide4">
+                    <div class="grid">
+                        <div class="item1" id="card401">
+                            <div class="card cardset4">
+                                <p class="cp">1</p>
+                            </div>
+                        </div>
+                        <div class="item1" id="card402">
+                            <div class="card cardset4">
+                                <p class="cp">2</p>
+                            </div>
+                        </div>
+                        <div class="item1" id="card403">
+                            <a href="#slide5">
+                                <div class="card" id="diffcolor4">
+                                    <p>3</p>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="item1" id="card404">
+                            <div class="card cardset4">
+                                <p>4</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sli" id="slide5">
+                    <div class="grid">
+                        <div class="item1" id="card501">
+                            <div class="card" id="diffcolor5" onclick="runaway()">
+                                <p class="cp">1</p>
+                            </div>
+                        </div>
+                        <div class="item1" id="card502">
+                            <div class="card cardset5">
+                                <p class="cp">2</p>
+                            </div>
+                        </div>
+                        <div class="item1" id="card503">
+                            <div class="card cardset5">
+                                <p>3</p>
+                            </div>
+                        </div>
+                        <div class="item1" id="card504">
+                            <div class="card cardset5">
+                                <p>4</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <script src="app.js"></script>
+    </body>
+</html>
